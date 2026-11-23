@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recipe Empire</title>
+<meta name="description" content="Recipe Empire: Match Puzzle, a café puzzle game for Android by Nova Games Devs.">
+<style>
+/* System fonts only: the page loads nothing from other sites. */
+:root {
+  --bg: #faf3e6; --ink: #3a2e26; --muted: #6e5f52; --espresso: #5b3a24; --line: #e6d9c4;
+  --display: ui-rounded, "SF Pro Rounded", "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+  --body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #1c1713; --ink: #f1e8dc; --muted: #b9aa98; --espresso: #f0c890; --line: #3d332a; color-scheme: dark; }
+}
+body {
+  margin: 0; background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 17px; line-height: 1.6;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.wrap { max-width: 42rem; margin: 0 auto; padding-block: 48px 56px; display: grid; gap: 20px; }
+h1 { font-family: var(--display); color: var(--espresso); font-size: 2rem; line-height: 1.2; margin: 0; }
+p { margin: 0; }
+a { color: var(--espresso); }
+footer { color: var(--muted); font-size: .9rem; border-top: 1px solid var(--line); padding-top: 14px; }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <h1>Recipe Empire: Match Puzzle</h1>
+  <p>A café puzzle game for Android: trace ingredients in recipe order to serve your customers, and grow your café into an empire. Made by Nova Games Devs. Coming to Google Play.</p>
+  <p><a href="privacy.html">Privacy policy</a></p>
+  <footer>Questions: <a href="mailto:novagamesdevs@gmail.com">novagamesdevs@gmail.com</a></footer>
+</main>
+</body>
+</html>
